@@ -1,0 +1,15 @@
+#navbar {
+    padding: 15px 100px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 2px 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+ul li a:hover {
+    color: rgb(109, 70, 219) !important;
+}
+
+ul li a {
+    font-size: 1.1em !important;
+}

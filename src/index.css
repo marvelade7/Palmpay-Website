@@ -1,0 +1,68 @@
+* {
+    scrollbar-width: none;
+}
+
+.section-card div {
+    background-color: rgb(73, 1, 129);
+    text-align: center;
+    padding: 25px 40px;
+    color: white;
+    border-radius: 25px;
+    border-bottom: 10px solid rgb(255, 215, 76);
+    width: 500px;
+}
+
+.section-card div p {
+    margin: 0;
+}
+
+.section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 70px 170px;
+    gap: 70px;
+}
+
+.section div h2 {
+    font-size: 3.7em;
+    margin: 0;
+    font-weight: 700;
+    color: rgb(73, 1, 129);
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+.section div .p {
+    margin: 46px 0;
+    font-size: 1.5em;
+    font-weight: 500;
+}
+
+.section div p {
+    margin: 0;
+}
+
+.secImg {
+    width: 550px;
+    border-radius: 30px;
+}
+
+.sec-block {
+    background-color: rgb(143, 0, 255);
+    padding: 20px 40px;
+    font-size: 1.3em;
+    color: white;
+    border-bottom: 7px solid rgb(255, 184, 0);
+    border-right: 7px solid rgb(255, 184, 0);
+    font-weight: 500;
+    text-align: center;
+}
+
+.footer-links p {
+    margin: 0;
+    cursor: pointer;
+}
+
+.footer-links p:hover {
+    color: rgb(137, 136, 136);
+}
